@@ -1,18 +1,38 @@
-# Virtual environment
-venv/
-.venv/
 
-# Python cache
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Python
+backend/venv/
+backend/.venv/
 __pycache__/
 *.py[cod]
 .pytest_cache/
 
 # Environment variables
 .env
+.env.*
+!.env.example
 
-# IDE
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Generated application data
+storage/datasets/*
+storage/models/*
+storage/reports/*
+
+# Preserve storage folder placeholders
+!storage/datasets/.gitkeep
+!storage/models/.gitkeep
+!storage/reports/.gitkeep
+
+# IDE and operating system
 .vscode/
-
-# Testing and coverage
-.coverage
-htmlcov/
+.idea/
+.DS_Store
+Thumbs.db
