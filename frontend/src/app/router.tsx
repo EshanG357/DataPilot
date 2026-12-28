@@ -2,8 +2,9 @@
 import { createRouter } from "@solidjs/router";
 
 import DashboardPage from "../pages/DashboardPage";
+import DatasetsPage from "../features/datasets/pages/DatasetsPage";
+
 import {
-  DatasetsPage,
   ProfilingPage,
   EdaPage,
   AutoMLPage,
