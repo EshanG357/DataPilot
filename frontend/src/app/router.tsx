@@ -3,9 +3,9 @@ import { createRouter } from "@solidjs/router";
 
 import DashboardPage from "../pages/DashboardPage";
 import DatasetsPage from "../features/datasets/pages/DatasetsPage";
+import ProfilingPage from "../features/profiling/pages/ProfilingPage";
 
 import {
-  ProfilingPage,
   EdaPage,
   AutoMLPage,
   ExplainabilityPage,

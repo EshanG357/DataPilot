@@ -873,3 +873,156 @@ button, input {
     grid-template-columns: 1fr;
   }
 }
+
+
+/* Data Profiling */
+
+.profiling-overview {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.profiling-stat-content {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+}
+
+.profiling-stat-label {
+  color: #8996aa;
+  font-size: 12px;
+}
+
+.profiling-stat-value {
+  color: #e5e7eb;
+  font-size: 26px;
+  overflow-wrap: anywhere;
+}
+
+.profiling-stat-description {
+  color: #71809a;
+  font-size: 11px;
+}
+
+.profiling-table-card {
+  padding: 0;
+  overflow: hidden;
+}
+
+.profiling-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.profiling-empty-message {
+  padding: 20px;
+  color: #8996aa;
+  font-size: 12px;
+}
+
+@media (max-width: 950px) {
+  .profiling-overview {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 500px) {
+  .profiling-overview {
+    grid-template-columns: 1fr;
+  }
+}
+
+.profiling-workspace {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.profiling-empty-state {
+  padding: 32px;
+  border: 1px dashed #354258;
+  border-radius: 12px;
+  background: #151e2d;
+}
+
+.profiling-empty-state h3 {
+  color: #e5e7eb;
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.profiling-empty-state p {
+  color: #8996aa;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+
+.profiling-file-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 18px 22px;
+  border: 1px solid #354258;
+  border-radius: 10px;
+  background: #151e2d;
+}
+
+.profiling-file-heading h3 {
+  color: #e5e7eb;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+.profiling-file-heading span {
+  color: #8996aa;
+  font-size: 12px;
+}
+
+.profiling-feedback {
+  color: #8996aa;
+  font-size: 13px;
+  padding: 16px 0;
+}
+
+.profiling-error {
+  padding: 14px 18px;
+  border: 1px solid #7f3434;
+  border-radius: 8px;
+  color: #fca5a5;
+  background: #321c25;
+  font-size: 13px;
+}
+
+.profiling-section-heading {
+  margin-top: 12px;
+}
+
+.profiling-section-heading h3 {
+  color: #e5e7eb;
+  font-size: 16px;
+  margin-bottom: 6px;
+}
+
+.profiling-section-heading p {
+  color: #8996aa;
+  font-size: 12px;
+}
+
+.profiling-table-wrapper th,
+.profiling-table-wrapper td {
+  white-space: nowrap;
+  min-width: 100px;
+}
+
+.profiling-table-wrapper th:first-child,
+.profiling-table-wrapper td:first-child {
+  min-width: 140px;
+}
+
+.profiling-table-wrapper td {
+  font-variant-numeric: tabular-nums;
+}

@@ -34,3 +34,32 @@ storage/reports/*
 .DS_Store
 Thumbs.db
 '@ | Set-Content .gitignore
+
+# Python virtual environments
+backend/venv/
+backend/.venv/
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Runtime data
+storage/datasets/*
+storage/models/*
+storage/reports/*
+!storage/datasets/.gitkeep
+!storage/models/.gitkeep
+!storage/reports/.gitkeep
